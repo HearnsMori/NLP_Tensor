@@ -1,0 +1,15 @@
+# For NLTK
+pyteaser
+nltk
+requests
+six
+beautifulsoup4
+lxml
+
+# For Deeplearing
+tensorflow
+numpy
+matplotlib
+
+#uncomment the following line to enable GPU support
+#tensorflow-gpu
